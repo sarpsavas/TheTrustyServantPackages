@@ -1,4 +1,4 @@
-package com.thetrustyservant.shared_kernel;
+package com.thetrustyservant.core;
 
 import java.util.ArrayList;
 import java.util.List;

@@ -1,4 +1,4 @@
-package com.thetrustyservant.shared_kernel;
+package com.thetrustyservant.core;
 
 import java.util.concurrent.atomic.AtomicBoolean;
 

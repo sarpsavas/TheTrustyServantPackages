@@ -1,4 +1,6 @@
-package com.thetrustyservent.cqrs.messaging;
+package com.thetrustyservant.messaging;
+
+import com.thetrustyservant.core.*;
 
 public interface CommandHandler<Command, Response> {
 

@@ -1,7 +1,6 @@
-package com.thetrustyservent.cqrs.messaging;
+package com.thetrustyservant.messaging;
 
-import com.thetrustyservant.cqrs.messaging;
-import com.thetrustyservant.shared_kernel;
+import com.thetrustyservant.core.*;
 
 public interface QueryHandler<Query, Response> {
 	<Response> Result<Response> handle(Query query, CancellationToken cancellationToken);

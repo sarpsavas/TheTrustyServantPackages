@@ -1,4 +1,4 @@
-package core;
+package com.thetrustyservant.core;
 
 import java.time.Instant;
 
