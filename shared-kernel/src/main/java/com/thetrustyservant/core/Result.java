@@ -32,8 +32,8 @@ public class Result<T> {
 		return new Result<Void>(null, false, error);
 	}
 	
-	public static <T> Result<T> failure(T value, Error error)
+	public static <T> Result<T> failuredByEntity(Error error)
 	{
-		return new Result<>(value, false, error);
+		return new Result<>(null,false, error);
 	}
 }

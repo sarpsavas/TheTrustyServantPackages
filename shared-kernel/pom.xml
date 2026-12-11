@@ -5,7 +5,7 @@
 
   <groupId>com.thetrustyservant</groupId>
   <artifactId>core</artifactId>
-  <version>0.0.1-SNAPSHOT</version>
+  <version>0.0.3</version>
 
   <name>core</name>
 
@@ -23,6 +23,19 @@
         <type>pom</type>
         <scope>import</scope>
       </dependency>
+      
+
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-web</artifactId>
+        <version>4.0.0</version> 
+    </dependency>
+
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-actuator</artifactId>
+        <version>4.0.0</version> 
+    </dependency>
     </dependencies>
   </dependencyManagement>
 
