@@ -1,0 +1,9 @@
+com\thetrustyservant\messaging\CommandHandler.class
+com\thetrustyservant\messaging\QueryHandler.class
+com\thetrustyservant\core\Error.class
+com\thetrustyservant\core\LocalDateTimeProvider.class
+com\thetrustyservant\messaging\Command.class
+com\thetrustyservant\core\ErrorType.class
+com\thetrustyservant\core\Result.class
+com\thetrustyservant\core\Pagination.class
+com\thetrustyservant\messaging\Query.class

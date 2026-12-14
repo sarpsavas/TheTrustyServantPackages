@@ -4,5 +4,5 @@ import com.thetrustyservant.core.*;
 
 public interface CommandHandler<Command, Response> {
 
-	<Response> Result<Response> handle(Command command);
+	Result<Response> handle(Command command);
 }
